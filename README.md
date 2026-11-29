@@ -7,4 +7,4 @@ Pages publiques de l'application Taylor, l'assistant du Trophée des Cantonniers
 - `conditions.html` : conditions d'utilisation
 
 Ces pages sont publiées avec GitHub Pages. Elles servent à l'écran de consentement Google.
-Remplacez `[ADRESSE E-MAIL DE CONTACT]` par l'adresse de contact avant la publication.
+Contact : tournoiinternetcportet@gmail.com
